@@ -73,6 +73,7 @@ export const WebPart = () => {
                             itemId: item.Id,
                             listName: wpInfo.cfg.ListName,
                             webUrl: wpInfo.cfg.WebUrl,
+                            visible: true,
                             modalProps: {
                                 onClose: () => {
                                     // Remove the form element
