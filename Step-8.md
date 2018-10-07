@@ -57,3 +57,5 @@ WPList.Configuration.WebPart.uninstall();
 ```
 
 [[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/uninstallSolution.png|alt=uninstall solution]]
+
+### [[Next Step|Step 9]]
