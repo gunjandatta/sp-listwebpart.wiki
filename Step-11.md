@@ -103,7 +103,7 @@ public render(): void {
 
 #### Load Method
 
-Display a loading message, and query the demo list for the items. After loading it, we will call the renderTable method we copied earlier.
+Display a loading message, and query the demo list for the items. After loading it, we will call the renderTable method we copied earlier. Add this code in the ```render``` method.
 
 ```
 // Render a loading dialog
