@@ -32,7 +32,7 @@ npm i --save gd-sprest-bs
 
 ### tsconfig.json
 
-As of this demo, you will need to update the tsconfig.json configuration for the gd-sprest-bs library to build. Update the ```lib``` property under ```compilerOptions``` from ```es2015.collection``` to ```es2015```.
+Currently, you will need to update the tsconfig.json configuration for the gd-sprest-bs library to build. Update the ```lib``` property under ```compilerOptions``` from ```es2015.collection``` to ```es2015```. I will look to make updates in the future to not have to do this in SPFx projects.
 
 ### config/config.json
 
