@@ -61,7 +61,7 @@ export const WebPart = () => {
                     data: item,
                     el: row.children[0],
                     isSmall: true,
-                    text: "View",
+                    text: "Edit",
                     type: Components.ButtonTypes.Secondary,
                     onClick: (btn) => {
                         let item = btn.data as Types.SP.IListItemResult;
