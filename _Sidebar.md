@@ -10,3 +10,4 @@
     - [[Create SPFx Project|Step 10]]
     - [[Copy Assets|Step 11]]
     - [[Build Project|Step 12]]
+    - [[Demo|Step 13]]
