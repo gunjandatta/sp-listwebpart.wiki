@@ -30,6 +30,21 @@ npm i --save gd-sprest-bs
 
 ## Update the SPFx Configuration
 
-TO DO
+### config/config.json
+
+Update the project configuration to mirror the external libraries. Since the gd-sprest-bs already contains the gd-sprest core library, we'll point both paths to the same file.
+
+```
+"externals": {
+  "gd-sprest": {
+    "path": "node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
+    "globalName": "$REST"
+  },
+  "gd-sprest-bs": {
+    "path": "node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
+    "globalName": "$REST"
+  }
+}
+```
 
 [[Next Step|Step 11]]
