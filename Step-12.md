@@ -1,6 +1,6 @@
 ### [[Previous Step|Step 11]]
 
-# Build Solution
+# Demo
 
 To build the solution, simply run ```gulp serve --nobrowser```. This will allow us to test the webpart in the local workbench. Reference the [SharePoint Documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/build-a-hello-world-web-part#preview-the-web-part-in-sharepoint) for additional information on this.
 
@@ -10,6 +10,14 @@ Open IE or Chrome. At the time of this demo, SPFx and the workbench doesn't work
 
 ### Add the WebPart
 
-Click on the "+" button to add a webpart. Select the "ListWebPart" and the table will be displayed. Clicking on "Edit" will display the edit form.
+Click on the "+" button to add a webpart.
 
-### [[Next Step|Step 13]]
+[[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/addSPFxWebPart.png|alt=add spfx webpart]]
+
+Select the "ListWebPart" and the table will be displayed.
+
+[[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/viewListTableSPFxWP.png|alt=view table]]
+
+Clicking on "Edit" will display the edit form.
+
+[[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/editItemFormSPFx.png|alt=edit item form]]
