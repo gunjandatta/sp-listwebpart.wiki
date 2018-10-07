@@ -1,4 +1,4 @@
-[[Previous Step|Step 9]]
+### [[Previous Step|Step 9]]
 
 # Create SPFx Project
 
@@ -47,4 +47,4 @@ Update the project configuration to mirror the external libraries. Since the gd-
 }
 ```
 
-[[Next Step|Step 11]]
+### [[Next Step|Step 11]]
