@@ -12,7 +12,9 @@ import { Helper } from "gd-sprest";
 
 ## Create the Configuration
 
-Utilize the intellisense to help build the configuration. We will include the configuration for our test list, as well as a method for generating the test data. The webpart template will generate the webpart in the gallery. The element and configuration ids of the webpart defined in [[Step 4]] must match the template. Also, note the javascript used to call the webpart list. We will utilize the SharePoint Script-On-Demand (SP.SOD) library to wait for this script to be loaded before initializing it.
+Utilize the intellisense to help build the configuration. We will include the configuration for our test list, as well as a method for generating the test data.
+
+The webpart configuration will generate a file in the webpart gallery. The element and configuration ids of the webpart defined in [[Step 4]] must match the template. Also, note the javascript used to call the webpart list. We will utilize the SharePoint Script-On-Demand (SP.SOD) library to wait for this script to be loaded before initializing it.
 
 ```
 /**
