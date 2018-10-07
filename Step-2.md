@@ -38,8 +38,7 @@ Refer to [typescript's documentation](https://www.typescriptlang.org/docs/handbo
 
 ### Webpack
 
-Refer to [webpack's documentation](https://webpack.js.org/configuration/) for an overview of the configuration file. In VS Code, create a file called ```webpack.config.js``` in the root folder.
-
+Refer to [webpack's documentation](https://webpack.js.org/configuration/) for an overview of the configuration file. In VS Code, create a file called ```webpack.config.js``` in the root folder. Since we are using multiple libraries, to make life easier, we will load the distribution file of the gd-sprest-bs library and use the "externals" property to define the library references. This library contains Bootstrap (full css + js), gd-sprest, and jQuery.
 
 ```
 var path = require("path");
@@ -51,12 +50,21 @@ module.exports = (env, argv) => {
     // Return the configuration
     return {
         // Main project file
-        entry: "./src/index.ts",
+        entry: [
+            "./node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
+            "./src/index.ts"
+        ],
 
         // Output information
         output: {
             path: path.resolve(__dirname, "dist"),
             filename: "demoListWP" + (isDev ? "" : ".min") + ".js"
+        },
+
+        // External Libraries
+        externals: {
+            "gd-sprest": "$REST",
+            "gd-sprest-bs": "$REST"
         },
 
         // Resolve the file names
