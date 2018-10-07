@@ -1,6 +1,6 @@
 # Custom SharePoint 2013/Online List WebPart
 
-This demo will give a step-by-step tutorial of creating a custom ribbon button.
+This demo will give a step-by-step tutorial of creating a custom list webpart for SharePoint 2013. Afterwards, we will upgrade the solution to an SPFx webpart for SharePoint Online.
 
 ## Required Tools
 
