@@ -12,7 +12,6 @@ Reference the [MS Documentation](https://docs.microsoft.com/en-us/sharepoint/dev
 
 - [[Create SPFx Project|Step 10]]
 - [[Copy Assets|Step 11]]
-- [[Build Solution|Step 12]]
-- [[Demo|Step 13]]
+- [[Demo|Step 12]]
 
 ### [[Next Step|Step 10]]
