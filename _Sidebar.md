@@ -6,3 +6,7 @@
     - [[Main Source File|Step 6]]
 - [[Build Solution|Step 7]]
 - [[Demo|Step 8]]
+- [[Upgrade to O365|Step 9]]
+    - [[Create SPFx Project|Step 10]]
+    - [[Copy Assets|Step 11]]
+    - [[Build Project|Step 12]]
