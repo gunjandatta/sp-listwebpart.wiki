@@ -4,12 +4,20 @@
 
 ## src/webparts/listWebPart/ListWebPartWebPart.ts
 
-### Import the Context Information
+### Imports
+
+We will import the references from the gd-sprest and gd-sprest-bs libraries.
 
 ```
 import { ContextInfo, List, SPTypes, Types } from "gd-sprest";
 import { Components } from "gd-sprest-bs";
 ```
+
+* ContextInfo - Required to set the page context for SPFx projects
+* List - Used to query the ```Demo List``` for data
+* SPTypes - Used to reference the ```ControlMode``` enumerator for the list item form type
+* Types - Interface reference
+* Components - The bootstrap components
 
 #### Copy the Code
 
