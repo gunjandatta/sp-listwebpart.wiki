@@ -36,6 +36,7 @@ export const WebPart = () => {
                 "<tr>",
                 "<th></th>",
                 "<th>Title</th>",
+                "<th>Description</th>",
                 "</tr>"
             ].join('\n');
             table.appendChild(header);
@@ -52,7 +53,8 @@ export const WebPart = () => {
                 let row = document.createElement("tr");
                 row.innerHTML = [
                     '<td></td>',
-                    '<td>' + item.Title + '</td>'
+                    '<td>' + item.Title + '</td>',
+                    '<td>' + item["Description"] + '</td>'
                 ].join('\n');
                 body.appendChild(row);
 
