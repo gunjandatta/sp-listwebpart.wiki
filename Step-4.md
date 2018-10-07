@@ -13,7 +13,7 @@ import { Components, WebParts } from "gd-sprest-bs";
 
 ## Create the WebPart
 
-We will create an instance of the list webpart. The onRenderItems event will give us the selected list information, as well as the items. We will render a table, with a button to view the item. The element and configuration id properties will be used in [[Step 5]], where we define the webpart.
+We will create an instance of the list webpart. The onRenderItems event will give us the selected list information, as well as the items. We will render a table, with a button to edit the item. The element and configuration id properties will be used in [[Step 5]], where we define the webpart.
 
 ```
 /**
