@@ -31,7 +31,7 @@ WPList.Configuration.WebPart.install();
 ```
 _Note - Wait for the list installation to complete, before generating the test data._
 
-[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/installSolution.png|alt=install solution]]
+[[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/installSolution.png|alt=install solution]]
 
 ## Add WebPart to Page
 
