@@ -21,3 +21,4 @@ This demo will give a step-by-step tutorial of creating a custom ribbon button.
     - [[Create SPFx Project|Step 10]]
     - [[Copy Assets|Step 11]]
     - [[Build Project|Step 12]]
+    - [[Demo|Step 13]]
