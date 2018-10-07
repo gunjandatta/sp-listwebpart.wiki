@@ -18,7 +18,7 @@ Enter the following options:
 * Type of Solution: **WebPart**
 * Name of Web Part: **ListWebPart**
 * WebPart Description: 
-* Framework: **No JavaScript Framework
+* Framework: **No JavaScript Framework**
 
 ## Install Libraries
 
