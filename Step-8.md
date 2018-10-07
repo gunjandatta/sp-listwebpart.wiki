@@ -52,7 +52,8 @@ Save the webpart, wait for the page to refresh and close the page to view the li
 To uninstall the solution, simply run the following:
 
 ```
-WPList.Configuration.uninstall();
+WPList.Configuration.List.uninstall();
+WPList.Configuration.WebPart.uninstall();
 ```
 
 [[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/uninstallSolution.png|alt=uninstall solution]]
