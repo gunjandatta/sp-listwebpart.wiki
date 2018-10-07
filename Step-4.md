@@ -66,9 +66,18 @@ export const WebPart = () => {
                     onClick: (btn) => {
                         let item = btn.data as Types.SP.IListItemResult;
 
+                        // Get the form element
+                        let elForm = document.querySelector("#dlg-listform");
+                        if (elForm == null) {
+                            // Create the element
+                            elForm = document.createElement("div");
+                            elForm.id = "dlg-listform";
+                            document.body.appendChild(elForm);
+                        }
+
                         // Render a list form
-                        let form = Components.ListFormDialog({
-                            el: document.body,
+                        Components.ListFormDialog({
+                            el: elForm,
                             controlMode: SPTypes.ControlMode.Edit,
                             itemId: item.Id,
                             listName: wpInfo.cfg.ListName,
@@ -77,7 +86,7 @@ export const WebPart = () => {
                             modalProps: {
                                 onClose: () => {
                                     // Remove the form element
-                                    document.body.removeChild(form.el);
+                                    document.body.removeChild(elForm);
                                 }
                             }
                         });
