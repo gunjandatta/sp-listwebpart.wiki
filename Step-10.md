@@ -28,11 +28,15 @@ We will only need to install the libraries under the "dependencies" property of 
 npm i --save gd-sprest-bs
 ```
 
-## Update the SPFx Configuration
+## [Update the SPFx Configuration](https://gunjandatta.github.io/extras/bs/spfx)
+
+### tsconfig.json
+
+As of this demo, you will need to update the tsconfig.json configuration for the gd-sprest-bs library to build. Update the ```lib``` property under ```compilerOptions``` from ```es2015.collection``` to ```es2015```.
 
 ### config/config.json
 
-Update the project configuration to mirror the external libraries. Since the gd-sprest-bs already contains the gd-sprest core library, we'll point both paths to the same file.
+Update the project configuration to set the gd-sprest and gd-sprest-bs library external library references, similar to the webpack configuration in the previous project. Since the gd-sprest-bs already contains the gd-sprest core library, we'll point both paths to the same file.
 
 ```
 "externals": {
