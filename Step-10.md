@@ -2,7 +2,7 @@
 
 # Create SPFx Project
 
-## Create the Project
+## Create the Project Folder
 
 Create the project folder, and navigate to it in your console. Below is the command to create the project.
 
