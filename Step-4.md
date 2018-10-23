@@ -67,7 +67,7 @@ We will create a renderTable method to contain the logic for rendering the data 
             let row = document.createElement("tr");
             row.innerHTML = [
                 '<td></td>',
-                '<td>' + item.Title + '</td>',
+                '<td>' + item["Title"] + '</td>',
                 '<td>' + item["Description"] + '</td>'
             ].join('\n');
             body.appendChild(row);
