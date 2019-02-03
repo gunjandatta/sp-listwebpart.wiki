@@ -26,7 +26,7 @@ Create the list and test data.
 
 ```
 WPList.Configuration.List.install();
-WPList.Configuration.List.generateTestData();
+WPList.Configuration.generateTestData();
 WPList.Configuration.WebPart.install();
 ```
 _Note - Wait for the list installation to complete, before generating the test data._
