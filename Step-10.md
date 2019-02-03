@@ -13,7 +13,7 @@ yo @microsoft/sharepoint
 Enter the following options:
 
 * Solution Name: **spfx-listwebpart**
-* Target Baseline: **SharePiont Online only (latest)**
+* Target Baseline: **SharePoint Online only (latest)**
 * Location of Files: **Use the current folder**
 * Type of Solution: **WebPart**
 * Name of Web Part: **ListWebPart**
