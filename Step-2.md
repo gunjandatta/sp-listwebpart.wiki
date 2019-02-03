@@ -11,7 +11,7 @@ We will update the project's configuration (package.json) file, which was create
 ```
 "scripts": {
   "build": "webpack --mode=development",
-  "prod": "webpack --mode=production",
+  "prod": "webpack --mode=production"
 }
 ```
 
