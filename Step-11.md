@@ -9,7 +9,7 @@
 We will import the references from the gd-sprest and gd-sprest-bs libraries.
 
 ```
-import { ContextInfo, List, SPTypes, Types } from "gd-sprest";
+import { ContextInfo, List, SP, SPTypes } from "gd-sprest";
 import { Components } from "gd-sprest-bs";
 ```
 
