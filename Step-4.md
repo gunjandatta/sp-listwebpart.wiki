@@ -7,7 +7,7 @@ The [gd-sprest-bs](https://gunjandatta.github.io/extras/bs) library extends the 
 ## Import the Bootstrap Components & WebParts
 
 ```
-import { SPTypes, Types } from "gd-sprest";
+import { SP, SPTypes } from "gd-sprest";
 import { Components, WebParts } from "gd-sprest-bs";
 ```
 
@@ -38,7 +38,7 @@ We will create a renderTable method to contain the logic for rendering the data 
 
 ```
     // Method to render the table
-    let renderTable = (el: HTMLElement, listName: string, items: Array<Types.SP.IListItemQueryResult>) => {
+    let renderTable = (el: HTMLElement, listName: string, items: Array<SP.IListItemQuery>) => {
         // Render the table
         Components.Table({
             el,
@@ -47,7 +47,7 @@ We will create a renderTable method to contain the logic for rendering the data 
                 {
                     name: "Actions",
                     isHidden: true,
-                    onRenderCell: (el, col, item: Types.SP.IListItemQueryResult) => {
+                    onRenderCell: (el, col, item: SP.IListItemQuery) => {
                         // Render an edit button
                         Components.Button({
                             el,
