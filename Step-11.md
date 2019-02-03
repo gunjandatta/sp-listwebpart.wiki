@@ -25,7 +25,7 @@ Copy the renderTable method from the ```wp.ts``` source file.
 
 ```
 // Method to render the table
-protected renderTable(el: HTMLElement, listName: string, items: Array<Types.SP.IListItemQueryResult>) {
+protected renderTable(el: HTMLElement, listName: string, items: Array<SP.IListItemQuery>) {
     // Render the table
     Components.Table({
       el,
@@ -34,7 +34,7 @@ protected renderTable(el: HTMLElement, listName: string, items: Array<Types.SP.I
         {
           name: "Actions",
           isHidden: true,
-          onRenderCell: (el, col, item: Types.SP.IListItemQueryResult) => {
+          onRenderCell: (el, col, item: SP.IListItemQuery) => {
             // Render an edit button
             Components.Button({
               el,
