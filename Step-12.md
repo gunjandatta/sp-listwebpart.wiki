@@ -2,6 +2,12 @@
 
 # Demo
 
+## Trust Certificate
+
+The following command **MUST** be run the first time: ```gulp trust-dev-cert```
+
+## Build and Host the Solution
+
 To build the solution, simply run ```gulp serve --nobrowser```. This will allow us to test the webpart in the local workbench. Reference the [SharePoint Documentation](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/build-a-hello-world-web-part#preview-the-web-part-in-sharepoint) for additional information on this.
 
 ## View WebPart
