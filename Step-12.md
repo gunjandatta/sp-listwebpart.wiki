@@ -12,7 +12,7 @@ To build the solution, simply run ```gulp serve --nobrowser```. This will allow 
 
 ## View WebPart
 
-Access the demo site containing the previous solution. If you uninstalled it, please re-install the list with the test data. Access the workbench by accessing ```https://[tenant].sharepoint.com/_layouts/15/workbench.aspx```.
+This solution uses the same list we created. If you uninstalled it, please re-install the list with the test data. Access the workbench by accessing ```https://[tenant].sharepoint.com/_layouts/15/workbench.aspx```.
 
 ### Add the WebPart
 
