@@ -9,7 +9,7 @@
 We will import the references from the gd-sprest and gd-sprest-bs libraries.
 
 ```
-import { ContextInfo, List, SP, SPTypes } from "gd-sprest";
+import { ContextInfo, List, SPTypes, Types } from "gd-sprest";
 import { Components } from "gd-sprest-bs";
 ```
 
@@ -25,7 +25,7 @@ Copy the renderTable method from the ```wp.ts``` source file.
 
 ```
 // Method to render the table
-protected renderTable(el: HTMLElement, listName: string, items: Array<SP.IListItemQuery>) {
+protected renderTable(el: HTMLElement, listName: string, items: Array<Types.SP.IListItemQuery>) {
     // Render the table
     Components.Table({
       el,
@@ -34,7 +34,7 @@ protected renderTable(el: HTMLElement, listName: string, items: Array<SP.IListIt
         {
           name: "Actions",
           isHidden: true,
-          onRenderCell: (el, col, item: SP.IListItemQuery) => {
+          onRenderCell: (el, col, item: Types.SP.IListItemQuery) => {
             // Render an edit button
             Components.Button({
               el,
