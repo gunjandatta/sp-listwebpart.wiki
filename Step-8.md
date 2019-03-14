@@ -31,6 +31,8 @@ WPList.Configuration.WebPart.install();
 ```
 _Note - Wait for the list installation to complete, before generating the test data._
 
+_Note - If you are using IE, the 'Promise' library will need to be included. Reference the [webpack configuration](https://gunjandatta.github.io/dev/webpack) documentation for additional details._
+
 [[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/installSolution.png|alt=install solution]]
 
 ## Add WebPart to Page
