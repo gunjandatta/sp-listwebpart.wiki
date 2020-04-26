@@ -2,6 +2,8 @@
 
 This demo will give a step-by-step tutorial of creating a custom list webpart for SharePoint 2013. Afterwards, we will upgrade the solution to an SPFx webpart for SharePoint Online.
 
+[[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/viewListTable.png|alt=view list table]]
+
 [[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/viewListTableSPFxWP.png|alt=view table]]
 
 [[https://github.com/gunjandatta/sp-listwebpart/blob/master/images/editItemFormSPFx.png|alt=edit item form]]
