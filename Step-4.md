@@ -7,8 +7,7 @@ The [gd-sprest-bs](https://gunjandatta.github.io/extras/bs) library extends the 
 ## Import the Bootstrap Components & WebParts
 
 ```
-import { SPTypes, Types } from "gd-sprest";
-import { Components, WebParts } from "gd-sprest-bs";
+import { Components, SPTypes, Types, WebParts } from "gd-sprest-bs";
 ```
 
 ## Create the WebPart
@@ -19,26 +18,22 @@ We will create an instance of the list webpart. The onRenderItems event will giv
 /**
  * WebPart
  */
-export const WebPart = () => {
-    // Create the list webpart
-    WebParts.WPList({
-        elementId: "wp-demolist",
-        cfgElementId: "wp-demolistcfg",
-        onRenderItems: (wpInfo, items) => {
-            // Render the table
-            renderTable(wpInfo.el, wpInfo.cfg.ListName, items as any);
-        }
-    });
-}
-```
+export class WebPart {
+    // Constructor
+    constructor(el: HTMLElement) {
+        // Create the webpart
+        WebParts.WPList({
+            elementId: "wp-demolist",
+            cfgElementId: "wp-demolistcfg",
+            onRenderItems: (wpInfo, items) => {
+                // Render the table
+                WebPart.renderTable(wpInfo.el, wpInfo.cfg.ListName, items as any);
+            }
+        });
+    }
 
-### Render Table Method
-
-We will create a renderTable method to contain the logic for rendering the data to an html element. This will make upgrading the solution to SPFx much simpler.
-
-```
     // Method to render the table
-    let renderTable = (el: HTMLElement, listName: string, items: Array<Types.SP.IListItemQuery>) => {
+    static renderTable = (el: HTMLElement, listName: string, items: Array<Types.SP.IListItemQuery>) => {
         // Render the table
         Components.Table({
             el,
@@ -91,6 +86,7 @@ We will create a renderTable method to contain the logic for rendering the data 
             ]
         });
     }
+}
 ```
 
 ### [[Next Step|Step 5]]

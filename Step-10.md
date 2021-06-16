@@ -10,9 +10,9 @@ Create the project folder, and navigate to it in your console. Below is the comm
 yo @microsoft/sharepoint
 ```
 
-Enter the following options:
+Enter the following options: _(Use default option if not displayed below)_
 
-* Solution Name: **spfx-listwebpart**
+* Solution Name: **sp-listwebpart**
 * Target Baseline: **SharePoint Online only (latest)**
 * Location of Files: **Use the current folder**
 * Type of Solution: **WebPart**
@@ -20,30 +20,75 @@ Enter the following options:
 * WebPart Description: 
 * Framework: **No JavaScript Framework**
 
-## Install Libraries
+## Create Clean-Up Script
 
-We will only need to install the libraries under the "dependencies" property of the package.json file, of the previous solution. Add them to the SPFx project.
+The clean-up script will delete the SPFx package solution.
+
+### ./clean.js
+
+```js
+const path = require("path");
+const project = require("./package.json");
+const fs = require("fs");
+
+// Get the spfx package
+const srcFile = path.join(__dirname, "dist/" + project.name + ".sppkg");
+
+// See if it exists
+if (fs.existsSync(srcFile)) {
+    // Delete the file
+    fs.unlinkSync(srcFile);
+
+    // Log
+    console.log("Deleted the SPFx package");
+} else {
+    // Log
+    console.log("SPFx package doesn't exist");
+}
+```
+
+## Update Build Process
+
+### ./package.json
+
+Update the main package.json build process to include the SPFx solution.
+
+```json
+{
+    "scripts": {
+        "all": "npm run clean && npm run build && npm run prod && npm run spfx",
+        "build": "webpack --mode development",
+        "clean": "node ./clean.js",
+        "prod": "webpack --mode production",
+        "spfx": "cd spfx && npm run package"
+    },
+}
+```
+
+### spfx/package.json
+
+Update the SPFx package.json build process to include a package option.
+
+```json
+{
+    "scripts": {
+        "build": "gulp bundle",
+        "clean": "gulp clean",
+        "package": "gulp clean && gulp build --ship && gulp bundle --ship && gulp package-solution --ship",
+        "test": "gulp test"
+    },
+}
+```
+
+## Update the SPFx Configuration
+
+### spfx/config/package-solution.json
+
+Update the location of the package.
 
 ```
-npm i --save gd-sprest-bs
-```
-
-## [Update the SPFx Configuration](https://gunjandatta.github.io/extras/bs/spfx)
-
-### config/config.json
-
-Update the project configuration to set the gd-sprest and gd-sprest-bs library external library references, similar to the webpack configuration in the previous project. Since the gd-sprest-bs already contains the gd-sprest core library, we'll point both paths to the same file.
-
-```
-"externals": {
-  "gd-sprest": {
-    "path": "node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
-    "globalName": "$REST"
-  },
-  "gd-sprest-bs": {
-    "path": "node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
-    "globalName": "$REST"
-  }
+"paths": {
+  "zippedPackage": "../../dist/sp-listwebpart.sppkg"
 }
 ```
 

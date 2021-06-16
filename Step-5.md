@@ -7,7 +7,7 @@ The [gd-sprest](https://gunjandatta.github.io/topics/automation) library has Hel
 ## Import the Components
 
 ```
-import { Helper, List, SPTypes } from "gd-sprest";
+import { Helper, List, SPTypes } from "gd-sprest-bs";
 ```
 
 ## Create the Configuration

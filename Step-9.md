@@ -2,7 +2,7 @@
 
 # Upgrade to O365
 
-Now we will upgrade the SharePoint 2013 solution to SharePoint Online.
+Now we will upgrade the SharePoint 2013 solution to SharePoint Online. We already created the methods for SPFx solutions, so we only need to reference the library.
 
 ## Requirements
 
@@ -11,7 +11,7 @@ Reference the [MS Documentation](https://docs.microsoft.com/en-us/sharepoint/dev
 ## Guide
 
 - [[Create SPFx Project|Step 10]]
-- [[Copy Assets|Step 11]]
+- [[Code Updates|Step 11]]
 - [[Demo|Step 12]]
 
 ### [[Next Step|Step 10]]
